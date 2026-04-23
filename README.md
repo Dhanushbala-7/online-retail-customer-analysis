@@ -65,11 +65,15 @@ These customers operate on an annual cycle, not monthly.
 ---
 
 ## Repository Structure
-├── retail_queries.sql      # All SQL queries with business context
-├── cohort_heatmap.py       # Python visualization code
-├── cohort_data.csv         # Exported cohort retention data
-├── cohort_heatmap.png      # Final retention heatmap
-└── README.md               # This file
+
+| File | Description |
+|---|---|
+| `retail_queries.sql` | All SQL queries with business context |
+| `cohort_heatmap.py` | Python cohort visualization code |
+| `cohort_data.csv` | Exported cohort retention data |
+| `cohort_heatmap.png` | Final retention heatmap |
+| `data_preparation.py` | Data loading and combining script |
+| `README.md` | This file |
 
 ---
 
